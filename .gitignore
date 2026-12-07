@@ -1,0 +1,17 @@
+# Flutter & Dart
+**/build/
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/windows/flutter/ephemeral/
+
+# IDE & Editor
+**/*.iml
+**/.idea/
+**/.vscode/
+
+# Environment & OS
+**/.env
+.DS_Store
+Thumbs.db
